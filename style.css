@@ -1,0 +1,822 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body{
+
+background-image:url("images/restaurant.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+background-attachment:fixed;
+
+min-height:100vh;
+
+}
+
+/* ==========================
+   DARK OVERLAY
+========================== */
+
+.overlay{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,0.55);
+
+    top:0;
+
+    left:0;
+
+}
+
+/* ==========================
+   LOGIN CONTAINER
+========================== */
+
+.login-container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ==========================
+   GLASS CARD
+========================== */
+
+.login-card{
+
+    width:400px;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.3);
+
+    box-shadow:0 10px 35px rgba(0,0,0,0.4);
+
+    text-align:center;
+
+    color:white;
+
+    animation:fadeIn 1s ease;
+
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+.logo{
+
+    width:90px;
+
+    margin-bottom:15px;
+
+}
+
+/* ==========================
+   HEADING
+========================== */
+
+.login-card h1{
+
+    font-size:28px;
+
+    margin-bottom:10px;
+
+    color:#FFD700;
+
+}
+
+.subtitle{
+
+    margin-bottom:25px;
+
+    color:#eee;
+
+}
+
+/* ==========================
+   INPUT
+========================== */
+
+input[type=text],
+input[type=password]{
+
+    width:100%;
+
+    padding:13px;
+
+    margin:12px 0;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+    outline:none;
+
+}
+
+/* ==========================
+   PASSWORD BOX
+========================== */
+
+.password-box{
+
+    position:relative;
+
+}
+
+.password-box input{
+
+    width:100%;
+
+    padding-right:45px;
+
+}
+
+#togglePassword{
+
+    position:absolute;
+
+    right:15px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    color:#444;
+
+}
+
+/* ==========================
+   OPTIONS
+========================== */
+
+.options{
+
+    display:flex;
+
+    justify-content:flex-start;
+
+    margin:10px 0 20px;
+
+    font-size:14px;
+
+}
+
+.options label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:rgb(247, 242, 242);
+
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+button{
+
+    width:100%;
+
+    padding:13px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#ff6600;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#e65c00;
+
+    transform:scale(1.03);
+
+}
+
+/* ==========================
+   REGISTER LINK
+========================== */
+
+.register-link{
+
+    margin-top:20px;
+
+    color:white;
+
+}
+
+.register-link a{
+
+    color:#FFD700;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+.register-link a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ==========================
+   ANIMATION
+========================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:500px){
+
+.login-card{
+
+    width:90%;
+
+    padding:25px;
+
+}
+
+.login-card h1{
+
+    font-size:24px;
+
+}
+
+}
+/* ==========================
+   MENU
+========================== */
+.menu{
+
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+
+}
+
+
+.food{
+
+width:280px;
+background:white;
+padding:20px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+
+}
+
+
+.food img{
+
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:15px;
+
+}
+
+
+.food h2{
+
+color:#ff6600;
+margin:15px 0;
+
+}
+
+
+.food p{
+
+font-size:16px;
+margin:8px;
+
+}
+
+.menu-section{
+
+padding:40px;
+text-align:center;
+
+}
+
+
+.menu-section h1{
+
+font-size:35px;
+color:#ff6600;
+margin-bottom:10px;
+
+}
+
+
+.menu-section p{
+
+color:white;
+font-size:18px;
+
+}
+/* ==========================
+   FOOD IMAGE SLIDER
+========================== */
+
+
+/* FOOD SLIDER */
+
+.slider-container{
+
+width:80%;
+margin:30px auto;
+text-align:center;
+
+}
+
+
+.slider-container img{
+
+width:700px;
+max-width:100%;
+height:350px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+box-shadow:0 5px 20px rgba(0,0,0,0.4);
+
+}
+
+
+
+
+/* =====================
+BOOKING CONFIRMATION
+===================== */
+
+
+#confirmation{
+
+
+margin-top:30px;
+
+background:white;
+
+color:#333;
+
+padding:20px;
+
+border-radius:15px;
+
+text-align:center;
+
+width:350px;
+
+margin-left:auto;
+
+margin-right:auto;
+
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
+
+
+}
+
+
+
+#confirmation h2{
+
+
+color:#28a745;
+
+
+}
+
+
+
+#confirmation p{
+
+
+font-size:16px;
+
+margin:8px;
+
+
+}
+/* MENU FILTER */
+
+
+.filter-buttons{
+
+text-align:center;
+
+margin:30px;
+
+}
+
+
+
+.filter-buttons button{
+
+
+width:auto;
+
+padding:10px 20px;
+
+margin:5px;
+
+border-radius:20px;
+
+background:#ff6600;
+
+color:white;
+
+cursor:pointer;
+
+
+}
+
+
+.filter-buttons button:hover{
+
+background:#cc5200;
+
+}
+/* ==========================
+   TOP NAVIGATION BAR
+========================== */
+
+
+.navbar{
+
+
+width:100%;
+
+height:70px;
+
+background:#ff6600;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 40px;
+
+position:relative;
+
+z-index:10;
+
+
+}
+
+
+
+/* Logo */
+
+
+.logo-text{
+
+
+color:white;
+
+font-size:24px;
+
+font-weight:bold;
+
+
+}
+
+
+
+
+/* Menu links */
+
+
+.nav-links{
+
+
+display:flex;
+
+list-style:none;
+
+gap:30px;
+
+margin:0;
+
+padding:0;
+
+
+}
+
+
+
+.nav-links li a{
+
+
+color:white;
+
+text-decoration:none;
+
+font-size:17px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+
+}
+
+
+
+.nav-links li a:hover{
+
+
+color:#FFD700;
+
+
+}
+/* ==========================
+   TOP NAVIGATION BAR
+========================== */
+.home-content{
+
+
+text-align:center;
+
+padding:50px 20px;
+
+color:white;
+
+
+}
+
+/* =====================================
+   BOOKING PAGE
+===================================== */
+
+
+/* MAIN BOOKING SECTION */
+
+.booking-section {
+
+    min-height: calc(100vh - 70px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 50px 20px;
+
+}
+
+
+/* BOOKING CARD */
+
+.booking-card {
+
+    width: 450px;
+
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5);
+
+    box-sizing: border-box;
+
+}
+
+
+/* BOOKING HEADING */
+
+.booking-card h1 {
+
+    color: #ff6600;
+
+    margin-bottom: 10px;
+
+    font-size: 30px;
+
+}
+
+
+/* SUBTITLE */
+
+.booking-subtitle {
+
+    color: #555;
+
+    margin-bottom: 25px;
+
+    font-size: 16px;
+
+}
+
+
+/* INPUT FIELDS */
+
+.booking-card input {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin: 10px 0;
+
+    border: 1px solid #cccccc;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    box-sizing: border-box;
+
+    outline: none;
+
+}
+
+
+/* INPUT FOCUS */
+
+.booking-card input:focus {
+
+    border: 2px solid #ff6600;
+
+}
+
+
+/* LABELS */
+
+.booking-card label {
+
+    display: block;
+
+    text-align: left;
+
+    margin-top: 10px;
+
+    font-weight: bold;
+
+    color: #444;
+
+}
+
+
+/* BOOKING BUTTON */
+
+.booking-card button {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin-top: 20px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #ff6600;
+
+    color: white;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+}
+
+
+/* BUTTON HOVER */
+
+.booking-card button:hover {
+
+    background: #e65c00;
+
+}
+
+
+/* CONFIRMATION MESSAGE */
+
+#confirmation {
+
+    margin-top: 20px;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .booking-card {
+
+        width: 100%;
+
+        padding: 25px;
+
+    }
+
+
+    .booking-card h1 {
+
+        font-size: 24px;
+
+    }
+
+}
+
+
+

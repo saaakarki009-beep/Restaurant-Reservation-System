@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant Menu</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- Navigation Bar -->
+
+<nav class="navbar">
+
+    <div class="logo-text">
+        🍽 Restaurant Reservation
+    </div>
+
+
+    <ul class="nav-links">
+        
+
+        <li>
+            <a href="index.html">
+                Home
+            </a>
+        </li>
+
+
+        <li>
+            <a href="menu.html">
+                Menu
+            </a>
+        </li>
+
+
+        <li>
+            <a href="Booking.html">
+                Booking
+            </a>
+        </li>
+<!-- Dynamic Login Area -->
+
+<li id="loginLink">
+
+<a href="login.html">
+Login
+</a>
+
+</li>
+
+
+<li id="registerLink">
+
+<a href="register.html">
+Register
+</a>
+
+</li>
+
+
+<li id="userLink">
+
+</li>
+
+
+    </ul>
+
+</nav>
+
+
+
+<!-- Menu Section -->
+
+<section class="menu-section">
+
+
+    <h1>
+        🍴 Our Restaurant Menu
+    </h1>
+
+
+    <p>
+        Explore our delicious food items and reserve your table.
+    </p>
+    <!-- Menu Filter Buttons -->
+
+<div class="filter-buttons">
+
+
+<button onclick="filterMenu('All')">
+All
+</button>
+
+
+<button onclick="filterMenu('Momo')">
+Momo
+</button>
+
+
+<button onclick="filterMenu('Noodles')">
+Noodles
+</button>
+
+
+<button onclick="filterMenu('Main Course')">
+Main Course
+</button>
+
+
+<button onclick="filterMenu('Drinks')">
+Drinks
+</button>
+
+
+</div>
+
+
+
+    <!-- Dynamic Menu Items Will Load Here -->
+
+    <div class="menu" id="menuContainer">
+
+
+        <!-- Menu data from Menu.json will appear here -->
+
+
+    </div>
+
+
+</section>
+
+
+
+
+<script src="Menu.js"></script>
+
+
+<script>
+
+function logout(){
+
+    localStorage.removeItem("loggedInUser");
+
+    alert("Logged Out Successfully");
+
+    window.location.href="login.html";
+
+}
+
+
+</script>
+<script src="navbar.js"></script>
+
+</body>
+
+</html>

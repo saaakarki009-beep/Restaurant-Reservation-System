@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Restaurant Reservation System</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<!-- Navigation Bar -->
+
+<!-- =========================
+     COMMON NAVIGATION BAR
+========================== -->
+
+<nav class="navbar">
+
+    <div class="logo-text">
+
+        🍽 Restaurant Reservation
+
+    </div>
+
+
+    <ul class="nav-links">
+
+        <li>
+
+            <a href="index.html">
+
+                Home
+
+            </a>
+
+        </li>
+
+
+        <li>
+
+            <a href="menu.html">
+
+                Menu
+
+            </a>
+
+        </li>
+
+
+        <li>
+
+            <a href="Booking.html">
+
+                Booking
+
+            </a>
+
+        </li>
+
+
+        <li id="loginLink">
+
+            <a href="login.html">
+
+                Login
+
+            </a>
+
+        </li>
+
+
+        <li id="registerLink">
+
+            <a href="register.html">
+
+                Register
+
+            </a>
+
+        </li>
+
+
+        <li id="userLink">
+
+        </li>
+
+    </ul>
+
+</nav>
+
+<div style="text-align:center;padding:80px;color:white;">
+
+<h2>Welcome to Restaurant Reservation System</h2>
+<p><br>
+Experience authentic Nepali cuisine including
+Momo, Thakali Khana Set and traditional drinks.
+Book your table online easily.
+</br></p>
+<!-- Food Image Slider -->
+
+<div class="slider-container">
+
+
+    <img id="foodSlider"
+    src="images/chicken-momo.jpg"
+    alt="Nepali Food">
+
+
+</div>
+
+
+
+<script src="menu.js"></script>
+<script src="navbar.js"></script>
+
+</div>
+
+<script>
+
+let user=localStorage.getItem("loggedInUser");
+
+if(!user){
+
+    window.location.href="login.html";
+
+}
+
+function logout(){
+
+    localStorage.removeItem("loggedInUser");
+
+    alert("Logged Out Successfully");
+
+    window.location.href="login.html";
+
+}
+
+</script>
+<script>
+
+let foodImages = [
+
+    "images/chicken-momo.jpg",
+
+    "images/buff-momo.jpeg",
+
+    "images/thakali-set.jpg",
+
+    "images/chowmein.webp",
+
+    "images/masala-tea.jpeg"
+
+];
+
+
+let currentImage = 0;
+
+
+function changeFoodImage(){
+
+    document.getElementById("foodSlider").src =
+        foodImages[currentImage];
+
+    currentImage++;
+
+    if(currentImage >= foodImages.length){
+
+        currentImage = 0;
+
+    }
+
+}
+
+
+setInterval(changeFoodImage, 3000);
+
+</script>
+</body>
+
+</html>

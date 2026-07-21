@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant Reservation System - Register</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="login-container">
+
+    <div class="login-card">
+
+        <img src="images\logo.png"
+             class="logo"
+             alt="Restaurant Logo">
+
+        <h1>Create Account</h1>
+
+        <p class="subtitle">Register to Continue</p>
+
+        <form id="registerForm">
+
+            <input
+                type="text"
+                id="fullname"
+                placeholder="Full Name"
+                required
+            >
+
+            <label for="contact" style="display:block;text-align:left;color:white;margin-top:10px;">
+    Email Address or Phone Number
+</label>
+
+<input
+    type="text"
+    id="contact"
+    placeholder="Enter Email or Phone Number"
+    required
+>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Username"
+                required
+            >
+
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Password"
+                    required
+                >
+
+                <span id="togglePassword">👁</span>
+
+            </div>
+
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm Password"
+                    required
+                >
+
+                <span id="toggleConfirm">👁</span>
+
+            </div>
+
+            <button type="submit">
+
+                Register
+
+            </button>
+
+        </form>
+
+        <p class="register-link">
+
+            Already have an account?
+
+            <a href="login.html">
+
+                Login Here
+
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+<script src="auth.js"></script>
+
+<script>
+
+document.getElementById("registerForm").addEventListener("submit",registerUser);
+
+</script>
+
+</body>
+</html>

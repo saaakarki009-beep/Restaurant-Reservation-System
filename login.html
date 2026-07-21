@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Reservation System - Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="login-container">
+
+    <div class="login-card">
+
+        <img src="images\logo.png"
+             class="logo"
+             alt="Restaurant Logo">
+
+        <h1>Restaurant Reservation System</h1>
+
+        <p class="subtitle">Welcome Back! Please Login</p>
+
+        <form id="loginForm">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Username"
+                required
+            >
+
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Password"
+                    required
+                >
+
+                <span id="togglePassword">👁</span>
+
+            </div>
+
+            <div class="options">
+
+                <label>
+
+                    <input type="checkbox" id="remember">
+
+                    Remember Me
+
+                </label>
+
+            </div>
+
+            <button type="submit">
+
+                Login
+
+            </button>
+
+        </form>
+
+        <p class="register-link">
+
+            Don't have an account?
+
+            <a href="register.html">
+
+                Register Here
+
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+<script src="auth.js"></script>
+
+<script>
+
+document.getElementById("loginForm").addEventListener("submit",loginUser);
+
+</script>
+</body>
+</html>

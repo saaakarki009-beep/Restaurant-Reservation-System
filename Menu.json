@@ -1,0 +1,44 @@
+[
+    {
+        "name": "Chicken Momo",
+        "category": "Momo",
+        "price": 180,
+        "image": "images/chicken-momo.jpg"
+    },
+
+    {
+        "name": "Buff Momo",
+        "category": "Momo",
+        "price": 150,
+        "image": "images/buff-momo.jpeg"
+    },
+
+    {
+        "name": "Veg Momo",
+        "category": "Momo",
+        "price": 120,
+        "image": "images/veg-momo.jpg"
+    },
+
+    {
+        "name": "Chicken Chowmein",
+        "category": "Noodles",
+        "price": 160,
+        "image": "images/chowmein.webp"
+    },
+
+    {
+        "name": "Thakali Khana Set",
+        "category": "Main Course",
+        "price": 350,
+        "image": "images/thakali-set.jpg"
+
+    },   
+
+    {
+        "name": "Masala Tea",
+        "category": "Drinks",
+        "price": 60,
+        "image": "images/masala-tea.jpeg"
+    }
+]

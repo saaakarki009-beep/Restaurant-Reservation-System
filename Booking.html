@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant Reservation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVIGATION BAR
+    ========================== -->
+
+    <nav class="navbar">
+
+        <!-- RESTAURANT LOGO / TITLE -->
+
+        <div class="logo-text">
+
+            🍽 Restaurant Reservation
+
+        </div>
+
+
+        <!-- NAVIGATION LINKS -->
+
+        <ul class="nav-links">
+
+            <li>
+
+                <a href="index.html">
+
+                    Home
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="menu.html">
+
+                    Menu
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="booking.html">
+
+                    Booking
+
+                </a>
+
+            </li>
+
+
+            <!-- USER LOGIN INFORMATION -->
+
+            <li id="userLink">
+
+            </li>
+
+
+            <li id="loginLink">
+
+                <a href="login.html">
+
+                    Login
+
+                </a>
+
+            </li>
+
+
+            <li id="registerLink">
+
+                <a href="register.html">
+
+                    Register
+
+                </a>
+
+            </li>
+
+
+            <li id="logoutLink">
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <!-- =========================
+         CENTER BOOKING SECTION
+    ========================== -->
+
+    <main class="booking-section">
+
+
+        <!-- BOOKING CARD -->
+
+        <div class="booking-card">
+
+
+            <h1>
+
+                🍽 Book Your Table
+
+            </h1>
+
+
+            <p class="booking-subtitle">
+
+                Reserve your table and enjoy delicious food with us.
+
+            </p>
+
+
+
+            <!-- BOOKING FORM -->
+
+            <form id="bookingForm">
+
+
+                <!-- CUSTOMER NAME -->
+
+                <input
+
+                    type="text"
+
+                    id="customer"
+
+                    placeholder="Your Name"
+
+                    required
+
+                >
+
+
+
+                <!-- NUMBER OF PEOPLE -->
+
+                <input
+
+                    type="number"
+
+                    id="people"
+
+                    placeholder="Number of People"
+
+                    min="1"
+
+                    max="20"
+
+                    required
+
+                >
+
+
+
+                <!-- DATE -->
+
+                <label for="date">
+
+                    Select Date
+
+                </label>
+
+
+                <input
+
+                    type="date"
+
+                    id="date"
+
+                    required
+
+                >
+
+
+
+                <!-- TIME -->
+
+                <label for="time">
+
+                    Select Time
+
+                </label>
+
+
+                <input
+
+                    type="time"
+
+                    id="time"
+
+                    required
+
+                >
+
+
+
+                <!-- SUBMIT BUTTON -->
+
+                <button type="submit">
+
+                    Confirm Booking
+
+                </button>
+
+
+            </form>
+
+
+
+            <!-- CONFIRMATION MESSAGE -->
+
+            <div id="confirmation">
+
+            </div>
+
+
+        </div>
+
+    </main>
+
+
+
+    <!-- JAVASCRIPT FILES -->
+
+    <script src="Booking.js"></script>
+
+    <script src="navbar.js"></script>
+
+
+</body>
+
+</html>
